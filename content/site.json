@@ -1,0 +1,52 @@
+{
+  "principal_title": "Dear Parents and Little Learners",
+  "principal_message": "At our preschool, every child is welcomed with warmth, care, and respect. We believe that early education should build confidence, curiosity, kindness, and a lifelong love for learning. Our teachers work closely with families to create a safe and joyful environment where every child can learn, play, grow, and shine in their own unique way.",
+  "branches": [
+    {
+      "name": "Branch 1",
+      "address": "Sr.No. 67, Lane No.7, Santosh Nagar, Above Vitthal Rukmini Mandir, Akshay Mitra Mandal, Katraj, Pune-411046"
+    },
+    {
+      "name": "Branch 2",
+      "address": "Above Swami Samarth Math, Near D-Mart, Katraj Bhaji Mandai Line, Katraj, Pune – 411046"
+    }
+  ],
+  "phones": [
+    "7058110555",
+    "7741948222",
+    "7387060636"
+  ],
+  "email": "info@ourschool.edu",
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "8:00 AM – 4:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "9:00 AM – 12:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "stats": [
+    {
+      "value": "500+",
+      "label": "Happy Students"
+    },
+    {
+      "value": "30+",
+      "label": "Expert Teachers"
+    },
+    {
+      "value": "4",
+      "label": "Age Groups"
+    },
+    {
+      "value": "100%",
+      "label": "Parent Satisfaction"
+    }
+  ]
+}
