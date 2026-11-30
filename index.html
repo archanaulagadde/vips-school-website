@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIP’S International School – A World Of Learning &amp; Creativity</title>
+<style>
+:root{--bg:#fff8ef;--surf:#ffffff;--soft:#ffeedd;--ink:#3a2418;--mut:#7a6455;--pri:#e2603b;--pri2:#c94a27;--acc:#f7b538;--sage:#7fb08a;--line:#f1dfcc;--shadow:0 14px 34px rgba(150,80,30,.14);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1410;--surf:#2a1d17;--soft:#33241c;--ink:#fbeee0;--mut:#c4ab98;--pri:#ff8a5c;--pri2:#ff7a47;--line:#46322a;--shadow:0 14px 34px rgba(0,0,0,.45)}}
+:root[data-theme="dark"]{--bg:#1d1410;--surf:#2a1d17;--soft:#33241c;--ink:#fbeee0;--mut:#c4ab98;--pri:#ff8a5c;--pri2:#ff7a47;--line:#46322a;--shadow:0 14px 34px rgba(0,0,0,.45)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+a{color:inherit;text-decoration:none}.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:29;background:var(--bg)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font:700 1.05rem/1.2 Georgia,serif}
+.logo i{width:42px;height:42px;border-radius:50% 50% 50% 14px;background:linear-gradient(135deg,var(--pri),var(--acc));display:grid;place-items:center;font-style:normal;font-size:1.3rem}
+nav{display:flex;gap:6px}nav a{padding:8px 14px;border-radius:999px;color:var(--mut);font-weight:600;font-size:.95rem}nav a:hover{background:var(--soft);color:var(--pri2)}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;background:var(--pri);color:#fff;font-weight:700;border:0;cursor:pointer;font-size:.98rem;box-shadow:0 8px 18px rgba(226,96,59,.35);transition:.2s}
+.btn:hover{transform:translateY(-2px);background:var(--pri2)}.btn.alt{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--pri)}.btn.sm{padding:8px 16px;font-size:.88rem;box-shadow:none}
+@media(max-width:860px){nav{display:none}}
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55}.b1{width:380px;height:380px;background:var(--acc);right:-80px;top:-60px;opacity:.35}.b2{width:240px;height:240px;background:var(--sage);left:-80px;bottom:-60px;opacity:.3}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.1rem);margin-bottom:.35em}.hero h1 em{font-style:normal;color:var(--pri)}
+.hero p{color:var(--mut);font-size:1.12rem;max-width:520px}.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.scene{position:relative;aspect-ratio:1;max-width:460px;margin-inline:auto;width:100%}
+.disc{position:absolute;inset:6%;border-radius:46% 54% 50% 50%/52% 46% 54% 48%;background:linear-gradient(145deg,var(--acc),var(--pri));box-shadow:var(--shadow);display:grid;place-items:center;font-size:clamp(5rem,14vw,8rem)}
+.pill{position:absolute;background:var(--surf);padding:10px 18px;border-radius:999px;font-weight:700;box-shadow:var(--shadow);font-size:.9rem;animation:fl 5s ease-in-out infinite}
+.pill:nth-of-type(2){animation-delay:-2s}@keyframes fl{50%{transform:translateY(-8px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.scene{max-width:340px}}
+.badge{position:absolute;right:2%;bottom:6%;width:112px;height:112px;border-radius:50%;background:var(--surf);display:grid;place-items:center;text-align:center;box-shadow:var(--shadow);line-height:1.15;font-size:.75rem;color:var(--mut);border:3px dashed var(--acc)}.badge b{display:block;font:700 1.7rem Georgia,serif;color:var(--pri)}
+.notice{background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:18px 22px;margin-top:-46px;position:relative;box-shadow:var(--shadow);display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.notice h4{margin:0;color:var(--pri);display:flex;gap:8px;align-items:center}.notice ul{margin:0;padding:0;list-style:none;flex:1;min-width:220px;display:grid;gap:6px}
+.notice li{display:flex;justify-content:space-between;gap:10px;color:var(--mut)}.notice li button{background:none;border:0;cursor:pointer;color:var(--pri)}
+section{padding:84px 0}.eyebrow{display:inline-block;color:var(--pri2);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
+.head{max-width:620px;margin-bottom:38px}.head h2{font-size:clamp(1.9rem,3.8vw,2.7rem)}.head p{color:var(--mut);margin:0}
+.center{text-align:center;margin-inline:auto}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:36% 64% 40% 60%/50% 40% 60% 50%;background:linear-gradient(160deg,var(--sage),var(--acc));display:grid;place-items:center;font-size:6rem;box-shadow:var(--shadow);max-width:400px;width:100%;margin-inline:auto}
+.about>div>p{color:var(--mut);font-size:1.08rem}
+.mvv{display:grid;gap:14px;margin-top:22px}.mvv div{display:flex;gap:16px;background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:18px}
+.mvv span{font-size:1.8rem;width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;flex:none}.mvv h4{margin:0 0 2px;font-size:1.1rem}.mvv p{margin:0;color:var(--mut);font-size:.95rem}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.stats{background:linear-gradient(120deg,var(--pri),#f0833a);color:#fff;border-radius:30px;padding:36px 20px;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:14px;box-shadow:var(--shadow)}
+.stats b{display:block;font:700 2.6rem Georgia,serif}.stats small{opacity:.92}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.alt-bg{background:var(--soft)}
+.princ{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center;background:var(--surf);border-radius:32px;padding:38px;border:1px solid var(--line);box-shadow:var(--shadow);position:relative}
+.princ .pp{width:230px;height:230px;border-radius:50%;background:linear-gradient(145deg,var(--acc),var(--pri));display:grid;place-items:center;font-size:5rem;border:8px solid var(--soft)}
+.princ blockquote{margin:0;color:var(--mut);font-size:1.08rem;position:relative}.princ blockquote::before{content:"“";position:absolute;top:-36px;left:-8px;font:700 5rem Georgia,serif;color:var(--acc)}
+.princ cite{display:block;margin-top:14px;font:700 1rem Georgia,serif;color:var(--ink);font-style:normal}
+@media(max-width:760px){.princ{grid-template-columns:1fr;text-align:center;padding:28px}.princ .pp{margin:auto;width:170px;height:170px}}
+.classes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.cls{background:var(--surf);border-radius:26px;padding:28px;border:1px solid var(--line);position:relative;overflow:hidden;transition:.25s}
+.cls:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:var(--shadow)}.cls::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:var(--c);opacity:.25}
+.cls .ic{font-size:2.4rem;width:68px;height:68px;border-radius:22px;background:var(--c);display:grid;place-items:center;margin-bottom:16px}.cls p{color:var(--mut);margin:0 0 14px;font-size:.95rem}
+.age{display:inline-block;padding:5px 14px;border-radius:999px;background:var(--soft);font-weight:700;font-size:.82rem;color:var(--pri2)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;align-items:center}
+.tab{padding:9px 20px;border-radius:999px;border:2px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer;font-weight:700}.tab.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.up{margin-left:auto;display:none;gap:10px;align-items:center}.up.show{display:flex}
+.gal{columns:3 260px;column-gap:16px}
+.item{break-inside:avoid;margin-bottom:16px;border-radius:22px;overflow:hidden;position:relative;background:var(--surf);border:1px solid var(--line);cursor:pointer;transition:.2s}.item:hover{transform:scale(1.015)}
+.item img,.item video{width:100%;display:block}.item .cap{padding:10px 16px;font-size:.9rem;color:var(--mut)}
+.item .del{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.65);color:#fff;border:0;border-radius:50%;width:30px;height:30px;cursor:pointer}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;font-size:2.8rem;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 40%,var(--surf)),color-mix(in srgb,var(--pri) 25%,var(--surf)))}
+.note{color:var(--mut);font-size:.9rem;margin-top:12px}
+.lb{position:fixed;inset:0;background:rgba(20,10,5,.93);z-index:50;display:none;place-items:center;padding:20px}.lb.on{display:grid}
+.lb img,.lb video{max-width:100%;max-height:86vh;border-radius:14px}.lb button{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;background:#fff;border:0;border-radius:50%;width:40px;height:40px;font-size:1.2rem;cursor:pointer}
+footer{background:#3a2418;color:#f3dcc7;padding:60px 0 calc(24px + env(safe-area-inset-bottom,0px))}
+.fg{display:grid;grid-template-columns:1.1fr .8fr 1.6fr 1fr;gap:30px}.fg h4{color:#fff;font-size:1.1rem}.fg ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.95rem}.fg a:hover{color:var(--acc)}
+.soc{display:flex;gap:10px;margin-top:14px}.soc a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-top:20px;text-align:center;font-size:.88rem;opacity:.8}
+@media(max-width:860px){.fg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fg{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><i>🌻</i>VIP’S International School</a>
+<nav><a href="#top">Home</a><a href="#about">About Us</a><a href="#classes">Academics</a><a href="#gallery">Facilities</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+<a class="btn sm" href="#contact">Admission Open</a></div></header>
+
+<main id="top">
+<div class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="wrap">
+<div><span class="eyebrow">Admission Open</span>
+<h1>A World Of <em>Learning</em> &amp; Creativity</h1>
+<p>Building bright futures through quality education, innovation, creativity and character development.</p>
+<div class="cta"><a class="btn" href="#contact">Admission Open</a><a class="btn alt" href="#about">Learn More</a></div></div>
+<div class="scene"><div class="disc">🧒</div><div class="pill" style="left:-2%;top:14%">🎨 Creativity</div><div class="pill" style="right:-2%;top:36%">📚 Learning</div><div class="badge"><div><b>15+</b>Years of<br>Excellence</div></div></div>
+</div></div>
+
+<div class="wrap"><div class="notice"><h4>📢 Notices</h4><ul id="nl"><li>Loading notices...</li></ul></div></div>
+
+<section id="about"><div class="wrap about">
+<div class="photo">👧👦</div>
+<div><span class="eyebrow">Who We Are</span><h2>About Our School</h2>
+<p>We are a joyful preschool dedicated to nurturing curious minds and confident hearts. Through play-based learning, caring teachers, and a safe environment, we help every child discover the wonder of learning.</p>
+<div class="mvv">
+<div><span>🎯</span><section style="padding:0;display:block"><h4>Our Mission</h4><p>To inspire a lifelong love of learning through creativity, exploration, and kindness.</p></section></div>
+<div><span>💡</span><section style="padding:0;display:block"><h4>Our Vision</h4><p>To be a leading preschool where every child feels valued, supported, and ready to shine.</p></section></div>
+<div><span>🤝</span><section style="padding:0;display:block"><h4>Our Values</h4><p>Respect, curiosity, teamwork, and joy guide everything we do every day.</p></section></div>
+</div></div></div></section>
+
+<div class="wrap"><div class="stats" id="statsRow"><div><b>500+</b><small>Happy Students</small></div><div><b>30+</b><small>Expert Teachers</small></div><div><b>4</b><small>Age Groups</small></div><div><b>100%</b><small>Parent Satisfaction</small></div></div></div>
+
+<section class="alt-bg" style="margin-top:84px" id="principal"><div class="wrap">
+<div class="head center" style="text-align:center"><span class="eyebrow">Our Leadership</span><h2>Message from Our Principal</h2><p>A warm note from the guiding heart of our preschool community.</p></div>
+<div class="princ"><div class="pp">👩‍🏫</div><div><span class="age">Principal’s Message</span><h3 id="pTitle" style="margin-top:12px">Dear Parents and Little Learners</h3>
+<blockquote><span id="pText">At our preschool, every child is welcomed with warmth, care, and respect. We believe that early education should build confidence, curiosity, kindness, and a lifelong love for learning. Our teachers work closely with families to create a safe and joyful environment where every child can learn, play, grow, and shine in their own unique way.</span><cite>— Principal</cite></blockquote></div></div>
+</div></section>
+
+<section id="classes"><div class="wrap">
+<div class="head center" style="text-align:center"><span class="eyebrow">What We Offer</span><h2>Our Classes</h2><p>A nurturing environment for every stage of early childhood learning.</p></div>
+<div class="classes">
+<div class="cls" style="--c:#ffd6c2"><div class="ic">🧸</div><h3>Playgroup</h3><p>Sensory play, music, and motor skill activities that build confidence and social awareness.</p><span class="age">Age 1.5 – 2.5 years</span></div>
+<div class="cls" style="--c:#ffe3a3"><div class="ic">🎨</div><h3>Nursery</h3><p>Introduction to letters, numbers, colors, and creative expression through art and craft.</p><span class="age">Age 2.5 – 3.5 years</span></div>
+<div class="cls" style="--c:#cfe8d3"><div class="ic">📚</div><h3>Junior KG</h3><p>Pre-reading, pre-writing, and early math skills developed through interactive lessons.</p><span class="age">Age 3.5 – 4.5 years</span></div>
+<div class="cls" style="--c:#f8c9d4"><div class="ic">🌟</div><h3>Senior KG</h3><p>School readiness with advanced literacy, numeracy, and independent learning habits.</p><span class="age">Age 4.5 – 5.5 years</span></div>
+</div></div></section>
+
+<section id="gallery" class="alt-bg"><div class="wrap">
+<div class="head"><span class="eyebrow">Gallery</span><h2>Moments at Our School</h2><p>Photos and videos from our classrooms, events and campus.</p></div>
+<div class="tabs"><button class="tab on" data-f="all">All</button><button class="tab" data-f="image">Photos</button><button class="tab" data-f="video">Videos</button>
+</div>
+<div class="gal" id="gal"></div>
+<p class="note" id="gnote"></p>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap"><div class="fg">
+<div><a class="logo" href="#top" style="color:#fff"><i>🌻</i>VIP’S International School</a><div class="soc"><a href="#">f</a><a href="#">ig</a><a href="#">▶</a><a href="#">𝕏</a></div></div>
+<div><h4>Quick Links</h4><ul><li><a href="#top">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#classes">Academics</a></li><li><a href="#gallery">Facilities</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h4>Contact Us</h4><ul id="contactList"><li>📍 <b>Branch 1</b> – Sr.No. 67, Lane No.7, Santosh Nagar, Above Vitthal Rukmini Mandir, Akshay Mitra Mandal, Katraj, Pune-411046</li><li>📍 <b>Branch 2</b> – Above Swami Samarth Math, Near D-Mart, Katraj Bhaji Mandai Line, Katraj, Pune – 411046</li><li>📞 <a href="tel:7058110555">7058110555</a> / <a href="tel:7741948222">7741948222</a> / <a href="tel:7387060636">7387060636</a></li><li>✉️ info@ourschool.edu</li></ul></div>
+<div><h4>Opening Hours</h4><ul id="hoursList"><li>Monday – Friday<br>8:00 AM – 4:00 PM</li><li>Saturday<br>9:00 AM – 12:00 PM</li><li>Sunday<br>Closed</li></ul></div>
+</div><div class="copy">© 2026 VIP’S International School. All Rights Reserved.</div></div></footer>
+<div class="lb" id="lb"><button id="x" aria-label="Close">✕</button><div id="lbc"></div></div>
+
+<script>
+var $=function(i){return document.getElementById(i)},items=[],filter="all";
+var samples=[["🏫","Our classrooms"],["🎭","Annual Day"],["🧩","Play time"],["⚽","Sports Day"],["🎨","Art & craft"],["📖","Story time"]];
+function j(u){return fetch(u).then(function(r){return r.json()}).catch(function(){return null})}
+function ytId(u){var m=String(u||"").match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);return m&&m[1]}
+function el(t,txt,c){var e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;return e}
+function tel(p){var a=el("a",p);a.href="tel:"+String(p).replace(/[^\d+]/g,"");return a}
+function applySite(s){if(!s)return;
+ if(s.principal_title)$("pTitle").textContent=s.principal_title;if(s.principal_message)$("pText").textContent=s.principal_message;
+ var c=$("contactList");c.textContent="";
+ (s.branches||[]).forEach(function(b){var li=el("li");li.appendChild(document.createTextNode("📍 "));li.appendChild(el("b",b.name));li.appendChild(document.createTextNode(" – "+b.address));c.appendChild(li)});
+ if((s.phones||[]).length){var li=el("li","📞 ");s.phones.forEach(function(p,i){if(i)li.appendChild(document.createTextNode(" / "));li.appendChild(tel(p))});c.appendChild(li)}
+ if(s.email){var li2=el("li","✉️ ");var a=el("a",s.email);a.href="mailto:"+s.email;li2.appendChild(a);c.appendChild(li2)}
+ if((s.hours||[]).length){var hl=$("hoursList");hl.textContent="";s.hours.forEach(function(x){var li=el("li",x.days);li.appendChild(document.createElement("br"));li.appendChild(document.createTextNode(x.time));hl.appendChild(li)})}
+ if((s.stats||[]).length){var st=$("statsRow");st.textContent="";s.stats.forEach(function(x){var d=el("div");d.appendChild(el("b",x.value));d.appendChild(el("small",x.label));st.appendChild(d)})}}
+function applyNotes(n){var ul=$("nl");ul.textContent="";var l=(n&&n.items)||[];if(!l.length){ul.appendChild(el("li","No new notices right now."));return}
+ l.forEach(function(x){var li=el("li");li.appendChild(el("span",x.text));if(x.date)li.appendChild(el("small",String(x.date).slice(0,10)));ul.appendChild(li)})}
+function applyGal(g){items=[];((g&&g.photos)||[]).forEach(function(p){items.push({type:"image",src:p.image,caption:p.caption})});
+ ((g&&g.videos)||[]).forEach(function(v){var id=ytId(v.youtube);if(id)items.push({type:"video",yt:id,caption:v.caption})});render()}
+function render(){var gal=$("gal");gal.textContent="";$("gnote").textContent=items.length?"":"Photos and videos coming soon.";
+ var list=items.filter(function(i){return filter==="all"||i.type===filter});
+ if(!items.length&&filter==="all"){samples.forEach(function(s){var d=el("div","","item"),p=el("div",s[0],"ph");d.appendChild(p);d.appendChild(el("div",s[1],"cap"));gal.appendChild(d)});return}
+ list.forEach(function(i){var d=el("div","","item");
+  if(i.type==="video"){var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+i.yt;f.loading="lazy";f.allowFullscreen=true;f.style.cssText="width:100%;aspect-ratio:16/9;border:0;display:block";f.title=i.caption||"School video";d.appendChild(f)}
+  else{var m=el("img");m.src=i.src;m.loading="lazy";m.alt=i.caption||"School photo";d.appendChild(m);d.onclick=function(){var c=$("lbc");c.textContent="";var b=el("img");b.src=i.src;c.appendChild(b);$("lb").classList.add("on")}}
+  if(i.caption)d.appendChild(el("div",i.caption,"cap"));gal.appendChild(d)})}
+$("lb").onclick=function(e){if(e.target.id==="lb"||e.target.id==="x"){this.classList.remove("on");$("lbc").textContent=""}};
+document.querySelectorAll(".tab").forEach(function(t){t.onclick=function(){document.querySelectorAll(".tab").forEach(function(x){x.classList.remove("on")});t.classList.add("on");filter=t.dataset.f;render()}});
+render();
+Promise.all([j("content/site.json"),j("content/notices.json"),j("content/gallery.json")]).then(function(r){applySite(r[0]);applyNotes(r[1]);applyGal(r[2])});
+</script>
+</body>
+</html>
