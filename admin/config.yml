@@ -1,0 +1,79 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/vips-school-website   # change this
+  branch: main
+  base_url: https://decap-proxy.YOUR-SUBDOMAIN.workers.dev   # your Cloudflare Worker address (OAuth proxy)
+
+media_folder: "uploads"
+public_folder: "uploads"
+
+collections:
+  - name: "settings"
+    label: "School Details"
+    files:
+      - name: "site"
+        label: "Contact, Principal, Stats"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - {label: "Principal heading", name: "principal_title", widget: "string"}
+          - {label: "Principal message", name: "principal_message", widget: "text"}
+          - label: "Branches"
+            name: "branches"
+            widget: "list"
+            fields:
+              - {label: "Branch name", name: "name", widget: "string"}
+              - {label: "Address", name: "address", widget: "text"}
+          - label: "Phone numbers"
+            name: "phones"
+            widget: "list"
+            field: {label: "Phone", name: "phone", widget: "string"}
+          - {label: "Email", name: "email", widget: "string"}
+          - label: "Opening hours"
+            name: "hours"
+            widget: "list"
+            fields:
+              - {label: "Days", name: "days", widget: "string"}
+              - {label: "Time", name: "time", widget: "string"}
+          - label: "Numbers on home page"
+            name: "stats"
+            widget: "list"
+            fields:
+              - {label: "Number", name: "value", widget: "string"}
+              - {label: "Label", name: "label", widget: "string"}
+  - name: "notices"
+    label: "Notices"
+    files:
+      - name: "notices"
+        label: "Notice board"
+        file: "content/notices.json"
+        format: "json"
+        fields:
+          - label: "Notices (newest first)"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "Notice", name: "text", widget: "string"}
+              - {label: "Date", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, required: false}
+  - name: "gallery"
+    label: "Gallery"
+    files:
+      - name: "gallery"
+        label: "Photos and videos"
+        file: "content/gallery.json"
+        format: "json"
+        fields:
+          - label: "Photos"
+            name: "photos"
+            widget: "list"
+            required: false
+            fields:
+              - {label: "Photo", name: "image", widget: "image"}
+              - {label: "Caption", name: "caption", widget: "string", required: false}
+          - label: "Videos (YouTube links)"
+            name: "videos"
+            widget: "list"
+            required: false
+            fields:
+              - {label: "YouTube link", name: "youtube", widget: "string"}
+              - {label: "Caption", name: "caption", widget: "string", required: false}
